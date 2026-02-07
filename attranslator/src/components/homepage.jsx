@@ -80,6 +80,7 @@ export function HomePage() {
             </div>
           </div>
         </div>
+        <br/>
       </section>
 
       {/* Features Section */}
